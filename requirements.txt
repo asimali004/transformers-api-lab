@@ -1,0 +1,4 @@
+# Install the CPU-only PyTorch wheel first (README).
+torch==2.10.0
+transformers==5.27.1
+tokenizers==0.23.3
