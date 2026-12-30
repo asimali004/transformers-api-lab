@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="map-title map-desc">
+<title id="map-title">Hugging Face Transformers API learning map</title>
+<desc id="map-desc">Static preview of the Hugging Face Transformers library tree for version 5.27.1. Click the linked image to open the interactive explorer. Learning branches: Environment and tokenization; Models, configuration and encoder tasks; Autoregressive generation; Encoder-decoder, vision and audio; Training and data collators; Pipelines, retrieval and latency; Gated production and capstone; Extended configuration and architecture labs; Generation processors and cache; Core API contracts and trainer utilities; Searchable API audit.</desc>
+<rect x="0" y="0" width="1440" height="820" rx="24" fill="#0c1d29"/>
+<rect x="27" y="27" width="1386" height="766" rx="20" fill="none" stroke="#244354" stroke-width="1.5"/>
+<text x="55" y="68" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="2">API LEARNING MAP</text>
+<text x="55" y="106" fill="#99b0bc" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" >Open the interactive map to explore each learning branch</text>
+<rect x="1105" y="48" width="278" height="44" rx="22" fill="#173746" stroke="#355764" stroke-width="1.5"/>
+<text x="1244" y="77" fill="#84e4ce" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing=".7">VERSION-PINNED STUDY</text>
+<path d="M720 431 C640 431,562 191.0,462 191.0" fill="none" stroke="#84e4ce" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C640 431,562 287.0,462 287.0" fill="none" stroke="#f9b46e" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C640 431,562 383.0,462 383.0" fill="none" stroke="#8cbcff" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C640 431,562 479.0,462 479.0" fill="none" stroke="#e79be6" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C640 431,562 575.0,462 575.0" fill="none" stroke="#b1d993" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C640 431,562 671.0,462 671.0" fill="none" stroke="#ff9eab" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C800 431,878 239.0,978 239.0" fill="none" stroke="#84e4ce" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C800 431,878 335.0,978 335.0" fill="none" stroke="#f9b46e" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C800 431,878 431.0,978 431.0" fill="none" stroke="#8cbcff" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C800 431,878 527.0,978 527.0" fill="none" stroke="#e79be6" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M720 431 C800 431,878 623.0,978 623.0" fill="none" stroke="#b1d993" stroke-opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="44" y="153.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#84e4ce" stroke-width="1.5"/>
+<circle cx="71" cy="191.0" r="7" fill="#84e4ce"/>
+<text id="branch-01" x="93" y="184.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="93" dy="0">Environment and</tspan><tspan x="93" dy="27">tokenization</tspan></text>
+<rect x="44" y="249.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#f9b46e" stroke-width="1.5"/>
+<circle cx="71" cy="287.0" r="7" fill="#f9b46e"/>
+<text id="branch-02" x="93" y="280.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="93" dy="0">Models, configuration and</tspan><tspan x="93" dy="27">encoder tasks</tspan></text>
+<rect x="44" y="345.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#8cbcff" stroke-width="1.5"/>
+<circle cx="71" cy="383.0" r="7" fill="#8cbcff"/>
+<text id="branch-03" x="93" y="389.7" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="93" dy="0">Autoregressive generation</tspan></text>
+<rect x="44" y="441.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#e79be6" stroke-width="1.5"/>
+<circle cx="71" cy="479.0" r="7" fill="#e79be6"/>
+<text id="branch-04" x="93" y="472.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="93" dy="0">Encoder-decoder, vision and</tspan><tspan x="93" dy="27">audio</tspan></text>
+<rect x="44" y="537.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#b1d993" stroke-width="1.5"/>
+<circle cx="71" cy="575.0" r="7" fill="#b1d993"/>
+<text id="branch-05" x="93" y="581.7" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="93" dy="0">Training and data collators</tspan></text>
+<rect x="44" y="633.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#ff9eab" stroke-width="1.5"/>
+<circle cx="71" cy="671.0" r="7" fill="#ff9eab"/>
+<text id="branch-06" x="93" y="664.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="93" dy="0">Pipelines, retrieval and</tspan><tspan x="93" dy="27">latency</tspan></text>
+<rect x="978" y="201.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#84e4ce" stroke-width="1.5"/>
+<circle cx="1005" cy="239.0" r="7" fill="#84e4ce"/>
+<text id="branch-07" x="1027" y="232.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="1027" dy="0">Gated production and</tspan><tspan x="1027" dy="27">capstone</tspan></text>
+<rect x="978" y="297.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#f9b46e" stroke-width="1.5"/>
+<circle cx="1005" cy="335.0" r="7" fill="#f9b46e"/>
+<text id="branch-08" x="1027" y="328.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="1027" dy="0">Extended configuration and</tspan><tspan x="1027" dy="27">architecture labs</tspan></text>
+<rect x="978" y="393.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#8cbcff" stroke-width="1.5"/>
+<circle cx="1005" cy="431.0" r="7" fill="#8cbcff"/>
+<text id="branch-09" x="1027" y="424.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="1027" dy="0">Generation processors and</tspan><tspan x="1027" dy="27">cache</tspan></text>
+<rect x="978" y="489.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#e79be6" stroke-width="1.5"/>
+<circle cx="1005" cy="527.0" r="7" fill="#e79be6"/>
+<text id="branch-10" x="1027" y="520.2" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="1027" dy="0">Core API contracts and</tspan><tspan x="1027" dy="27">trainer utilities</tspan></text>
+<rect x="978" y="585.0" width="418" height="76" rx="14" fill="#132b3a" stroke="#b1d993" stroke-width="1.5"/>
+<circle cx="1005" cy="623.0" r="7" fill="#b1d993"/>
+<text id="branch-11" x="1027" y="629.7" fill="#e5f2f3" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700"><tspan x="1027" dy="0">Searchable API audit</tspan></text>
+<rect x="542" y="299" width="356" height="264" rx="26" fill="#193b46" stroke="#84e4ce" stroke-width="1.5"/>
+<rect x="604" y="322" width="232" height="34" rx="16" fill="#0f2d38" stroke="#437f82" stroke-width="1.5"/>
+<text x="720" y="344" fill="#b6efe3" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" >v5.27.1</text>
+<text id="library-root" x="720" y="390.7" fill="#e5f2f3" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700"><tspan x="720" dy="0">Hugging Face</tspan><tspan x="720" dy="41">Transformers</tspan></text>
+<text x="720" y="465" fill="#b7cad0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" >11 learning branches</text>
+<rect x="588" y="490" width="264" height="48" rx="23" fill="#84e4ce"/>
+<text x="720" y="521" fill="#0c1d29" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" >CLICK TO EXPLORE  →</text>
+<path d="M55 755 H1385" stroke="#2c4958" stroke-width="1.5"/>
+<text x="55" y="781" fill="#99b0bc" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" >STATIC PREVIEW  •  Select the image to expand branches and search the full map.</text>
+<text x="1385" y="781" fill="#84e4ce" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" >AI ENGINEERING API NOTEBOOKS</text>
+</svg>

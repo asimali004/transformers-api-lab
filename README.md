@@ -2,7 +2,11 @@
 
 Version-pinned **5.27.1** API study, interactive map, and a practical reproducible project.
 
-[Original Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/transformers-a-practical-api-deep-dive) · [Repository notebook](./transformers-a-practical-api-deep-dive.ipynb) · [Interactive hosted tree](https://asimali004.github.io/ai-engineering-api-notebooks/transformers.html) · [Series hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Original Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/transformers-a-practical-api-deep-dive) · [Repository notebook](./transformers-a-practical-api-deep-dive.ipynb) · [Series hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![Hugging Face Transformers API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/transformers.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/transformers.html)** — expand branches, search sections and inspect the learning tree.
 
 Real CPU model/configuration tests use random weights or synthetic data. Architecture-, tokenizer-, processor-, distributed- and hardware-specific residuals remain in the inventory. 851 configuration round-trips and 133 tiny native model/head forwards; architecture-specific residual 5,792 not demonstrated.
 
